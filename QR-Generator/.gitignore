@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+output/
+
+# Virtual environments
+.venv
+
+# Misc
+.DS_Store
+.notes
+
+# PyInstaller spec files
+*.spec
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# OS-specific files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
